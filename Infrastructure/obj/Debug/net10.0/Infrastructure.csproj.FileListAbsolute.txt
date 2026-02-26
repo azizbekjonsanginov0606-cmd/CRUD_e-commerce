@@ -1,0 +1,45 @@
+/home/hacker/C##/Ado.NetDemo/Infrastructure/bin/Debug/net10.0/Infrastructure.deps.json
+/home/hacker/C##/Ado.NetDemo/Infrastructure/bin/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/Ado.NetDemo/Infrastructure/bin/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/Ado.NetDemo/Infrastructure/bin/Debug/net10.0/Domain.dll
+/home/hacker/C##/Ado.NetDemo/Infrastructure/bin/Debug/net10.0/Domain.pdb
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.AssemblyReference.cache
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfoInputs.cache
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfo.cs
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.CoreCompileInputs.cache
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastr.15EFFBFE.Up2Date
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/refint/Infrastructure.dll
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/Ado.NetDemo/Infrastructure/obj/Debug/net10.0/ref/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.deps.json
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Domain.dll
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Domain.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.AssemblyReference.cache
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfoInputs.cache
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfo.cs
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.CoreCompileInputs.cache
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastr.15EFFBFE.Up2Date
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/refint/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Homework-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/ref/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.deps.json
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Domain.dll
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/bin/Debug/net10.0/Domain.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.AssemblyReference.cache
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfoInputs.cache
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfo.cs
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.CoreCompileInputs.cache
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastr.15EFFBFE.Up2Date
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/refint/Infrastructure.dll
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/Infrastructure.pdb
+/home/hacker/C##/kurci_C#.NET _М2/Classwork-h2/CRUD_H3/Infrastructure/obj/Debug/net10.0/ref/Infrastructure.dll

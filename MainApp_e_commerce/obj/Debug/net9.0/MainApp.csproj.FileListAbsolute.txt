@@ -1,0 +1,73 @@
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.exe
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.deps.json
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.runtimeconfig.json
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.pdb
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Npgsql.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.pdb
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.pdb
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.AssemblyReference.cache
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfoInputs.cache
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfo.cs
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.CoreCompileInputs.cache
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.Up2Date
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/refint/MainApp.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.pdb
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.genruntimeconfig.cache
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/ref/MainApp.dll
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.sourcelink.json
+C:/Users/HP/Desktop/C# Course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Dapper.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.exe
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.deps.json
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.runtimeconfig.json
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.pdb
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Npgsql.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.pdb
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.pdb
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.AssemblyReference.cache
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfoInputs.cache
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfo.cs
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.CoreCompileInputs.cache
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.sourcelink.json
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.Up2Date
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/refint/MainApp.dll
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.pdb
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.genruntimeconfig.cache
+C:/Users/HP/Desktop/c#-course/Ado.NetDemo/MainApp/obj/Debug/net9.0/ref/MainApp.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.deps.json
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.runtimeconfig.json
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/MainApp.pdb
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Npgsql.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Infrastructure.pdb
+/home/hacker/C##/Ado.NetDemo/MainApp/bin/Debug/net9.0/Domain.pdb
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.AssemblyReference.cache
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfoInputs.cache
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.AssemblyInfo.cs
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.CoreCompileInputs.cache
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.sourcelink.json
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.csproj.Up2Date
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/refint/MainApp.dll
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.pdb
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/MainApp.genruntimeconfig.cache
+/home/hacker/C##/Ado.NetDemo/MainApp/obj/Debug/net9.0/ref/MainApp.dll
